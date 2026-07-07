@@ -9,9 +9,9 @@ export function Navbar() {
                 <Link to='/' className="text-2xl font-bold">Farmais</Link>
 
                 <div className='flex gap-4'>
-                    <Link to='/'
+                    <Link to='/categorias'
                     className='hover:underline cursor-pointer'>Categorias</Link>
-                    <Link to='/'
+                    <Link to='/categorias/cadastrar'
                     className='hover:underline cursor-pointer'>Cadastrar Categoria</Link>
                     <Link to='/'
                     className='hover:underline cursor-pointer'>Produtos</Link>
